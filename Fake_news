@@ -1,0 +1,2 @@
+!pip install streamlit torch torchvision torchaudio pandas numpy scikit-learn matplotlib seaborn nltk pyngrok --quiet
+!python -m nltk.downloader punkt stopwords punkt_tab --quiet
